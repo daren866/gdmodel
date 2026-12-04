@@ -68,8 +68,8 @@
   "training_stats": {
     "total_phrases": 39,
     "categories": 7,
-    "last_training": "2026-12-02T23:27:53.104973",
-    "model_accuracy": 0.2542194128036499,
-    "model_loss": 3.5582621097564697
+    "last_training": "2026-12-04T02:37:01.380538",
+    "model_accuracy": 0.06223628669977188,
+    "model_loss": 4.88809871673584
   }
 }
